@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="190" viewBox="0 0 1000 190" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI Variable Display','Segoe UI',Helvetica,Arial,sans-serif">
+<defs><linearGradient id="blue" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#64c4ff"/><stop offset="1" stop-color="#0062e0"/></linearGradient><linearGradient id="orange" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#ffb65c"/><stop offset="1" stop-color="#f0522b"/></linearGradient><linearGradient id="purple" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#c9a2ff"/><stop offset="1" stop-color="#6e45e2"/></linearGradient><linearGradient id="green" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#6fe39a"/><stop offset="1" stop-color="#10a05a"/></linearGradient><linearGradient id="pink" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#ff8fb1"/><stop offset="1" stop-color="#e0306a"/></linearGradient><linearGradient id="graphite" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#8e8e93"/><stop offset="1" stop-color="#2c2c2e"/></linearGradient><linearGradient id="teal" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#6fe0e6"/><stop offset="1" stop-color="#0a8ea0"/></linearGradient><linearGradient id="yellow" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#ffd95c"/><stop offset="1" stop-color="#f29a00"/></linearGradient>
+<filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#1f2950" flood-opacity="0.13"/></filter>
+<radialGradient id="w1"><stop offset="0" stop-color="#b9d8ff"/><stop offset="1" stop-color="#b9d8ff" stop-opacity="0"/></radialGradient>
+<radialGradient id="w2"><stop offset="0" stop-color="#e2c6ff"/><stop offset="1" stop-color="#e2c6ff" stop-opacity="0"/></radialGradient>
+<radialGradient id="w3"><stop offset="0" stop-color="#ffd3bd"/><stop offset="1" stop-color="#ffd3bd" stop-opacity="0"/></radialGradient>
+</defs>
+<rect x="20" y="12" width="960" height="152" rx="42" fill="#eef0f7" stroke="#fff" stroke-width="1.5" filter="url(#shadow)"/>
+<rect x="58" y="36" width="74" height="74" rx="18" fill="url(#blue)" />
+<text x="95" y="83" font-size="28" font-weight="700" fill="#fff" text-anchor="middle">Py</text>
+<text x="95" y="139" font-size="15" font-weight="500" fill="#1d1d1f" text-anchor="middle">Python</text>
+<rect x="174" y="36" width="74" height="74" rx="18" fill="url(#orange)" />
+<text x="211" y="83" font-size="28" font-weight="700" fill="#fff" text-anchor="middle">Jv</text>
+<text x="211" y="139" font-size="15" font-weight="500" fill="#1d1d1f" text-anchor="middle">Java</text>
+<rect x="290" y="36" width="74" height="74" rx="18" fill="url(#graphite)" />
+<text x="327" y="83" font-size="28" font-weight="700" fill="#fff" text-anchor="middle">Rs</text>
+<text x="327" y="139" font-size="15" font-weight="500" fill="#1d1d1f" text-anchor="middle">Rust</text>
+<rect x="406" y="36" width="74" height="74" rx="18" fill="url(#teal)" />
+<text x="443" y="83" font-size="28" font-weight="700" fill="#fff" text-anchor="middle">Sq</text>
+<text x="443" y="139" font-size="15" font-weight="500" fill="#1d1d1f" text-anchor="middle">SQL</text>
+<rect x="522" y="36" width="74" height="74" rx="18" fill="url(#green)" />
+<text x="559" y="83" font-size="28" font-weight="700" fill="#fff" text-anchor="middle">Fa</text>
+<text x="559" y="139" font-size="15" font-weight="500" fill="#1d1d1f" text-anchor="middle">FastAPI</text>
+<rect x="638" y="36" width="74" height="74" rx="18" fill="url(#purple)" />
+<text x="675" y="83" font-size="28" font-weight="700" fill="#fff" text-anchor="middle">Re</text>
+<text x="675" y="139" font-size="15" font-weight="500" fill="#1d1d1f" text-anchor="middle">React</text>
+<rect x="754" y="36" width="74" height="74" rx="18" fill="url(#yellow)" />
+<text x="791" y="83" font-size="28" font-weight="700" fill="#fff" text-anchor="middle">Dk</text>
+<text x="791" y="139" font-size="15" font-weight="500" fill="#1d1d1f" text-anchor="middle">Docker</text>
+<rect x="870" y="36" width="74" height="74" rx="18" fill="url(#pink)" />
+<text x="907" y="83" font-size="28" font-weight="700" fill="#fff" text-anchor="middle">Mc</text>
+<text x="907" y="139" font-size="15" font-weight="500" fill="#1d1d1f" text-anchor="middle">MCP</text>
+</svg>
